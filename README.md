@@ -1,1 +1,0 @@
-This repository contains my PHP learning journey, from basic concepts to advanced topics. I use this repository to practice PHP programming, understand concepts, and improve my backend development skills.
